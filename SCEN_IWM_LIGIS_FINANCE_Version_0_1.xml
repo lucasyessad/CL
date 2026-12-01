@@ -1,0 +1,986 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<SunopsisExport>
+<Admin RepositoryVersion="05.02.02.11" IsLegacyIdCompatible="false" />
+<Encryption algorithm="AES" keyLength="128" exportKeyHash="IDaU3hPRRO6WTdO15eSuFhTic+yU+/tndZDmhC3wWuo=" keyVect="FIVrb+uc1Eah+H83NI1hdw==" exportKeySalt="2a6612da-174e-40fc-89cc-9915a3f3314e" containsCipherText="false"/>
+<Object class="com.sunopsis.dwg.dbobj.SnpScen">
+		<Field name="CecSessBehavior" type="java.lang.String">null</Field>
+	<Field name="CecSessPollIntv" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="ExtVersion" type="java.lang.String">null</Field>
+	<Field name="FirstDate" type="java.sql.Timestamp"><![CDATA[2026-12-01 11:53:53.857]]></Field>
+	<Field name="FirstUser" type="java.lang.String"><![CDATA[DEVLYE1]]></Field>
+	<Field name="GlobalId" type="java.lang.String"><![CDATA[799c11fb-4334-41f6-8633-dc42e54f21b3]]></Field>
+	<Field name="IndChange" type="java.lang.String"><![CDATA[I]]></Field>
+	<Field name="IndPromptParam" type="java.lang.String"><![CDATA[1]]></Field>
+	<Field name="IntVersion" type="com.sunopsis.sql.DbInt"><![CDATA[2]]></Field>
+	<Field name="IsMaterialized" type="java.lang.String"><![CDATA[0]]></Field>
+	<Field name="IDeploySpec" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="IMapping" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="IPackage" type="com.sunopsis.sql.DbInt"><![CDATA[394833]]></Field>
+	<Field name="IPop" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="IScenFolder" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="ITrt" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="ITxtScen" type="com.sunopsis.sql.DbInt"><![CDATA[224915441]]></Field>
+	<Field name="IVar" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="LastDate" type="java.sql.Timestamp"><![CDATA[2026-12-01 11:53:57.857]]></Field>
+	<Field name="LastUser" type="java.lang.String"><![CDATA[DEVLYE1]]></Field>
+	<Field name="MaxCecSess" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="RepGuid" type="java.lang.String">null</Field>
+	<Field name="RepVersion" type="java.lang.String">null</Field>
+	<Field name="RestartType" type="java.lang.String">null</Field>
+	<Field name="ScenName" type="java.lang.String"><![CDATA[IWM_LIGIS_FINANCE]]></Field>
+	<Field name="ScenNo" type="com.sunopsis.sql.DbInt"><![CDATA[1626559]]></Field>
+	<Field name="ScenSnapshotNo" type="com.sunopsis.sql.DbInt"><![CDATA[1]]></Field>
+	<Field name="ScenVersion" type="java.lang.String"><![CDATA[0_1]]></Field>
+	<Field name="VLastDate" type="java.sql.Timestamp">null</Field>
+</Object>
+<Object class="com.sunopsis.dwg.dbobj.SnpExpTxtHeader">
+		<Field name="GlobalId" type="java.lang.String"><![CDATA[bb499b05-cba8-4a47-9c66-5272d3cb9f8c]]></Field>
+	<Field name="ITxt" type="com.sunopsis.sql.DbInt"><![CDATA[224915441]]></Field>
+	<Field name="Txt" type="java.lang.String"><![CDATA[-SCEN_STATUS=VALID]]></Field>
+</Object>
+<Object class="com.sunopsis.dwg.dbobj.SnpVarScen">
+		<Field name="DefDate" type="java.sql.Timestamp">null</Field>
+	<Field name="DefN" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="DefV" type="java.lang.String"><![CDATA[4]]></Field>
+	<Field name="GlobalId" type="java.lang.String"><![CDATA[77ad4c68-3136-43e4-a607-edba467222a0]]></Field>
+	<Field name="IndStore" type="java.lang.String"><![CDATA[L]]></Field>
+	<Field name="ITxtDefT" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="ITxtVar" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="ScenNo" type="com.sunopsis.sql.DbInt"><![CDATA[1626559]]></Field>
+	<Field name="VarDatatype" type="java.lang.String"><![CDATA[A]]></Field>
+	<Field name="VarLongValue" type="java.lang.String">null</Field>
+	<Field name="VarName" type="java.lang.String"><![CDATA[INEO.V_LIGIS_BAUX_NB_MOIS_RECALCUL]]></Field>
+	<Field name="VarParam" type="java.lang.String"><![CDATA[1]]></Field>
+	<Field name="VarParamOrder" type="com.sunopsis.sql.DbInt"><![CDATA[1]]></Field>
+</Object>
+<Object class="com.sunopsis.dwg.dbobj.SnpVarScen">
+		<Field name="DefDate" type="java.sql.Timestamp">null</Field>
+	<Field name="DefN" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="DefV" type="java.lang.String"><![CDATA[]]></Field>
+	<Field name="GlobalId" type="java.lang.String"><![CDATA[51f5e1ad-e8a3-45a0-a7cd-d8a16cea8902]]></Field>
+	<Field name="IndStore" type="java.lang.String"><![CDATA[H]]></Field>
+	<Field name="ITxtDefT" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="ITxtVar" type="com.sunopsis.sql.DbInt"><![CDATA[224915442]]></Field>
+	<Field name="ScenNo" type="com.sunopsis.sql.DbInt"><![CDATA[1626559]]></Field>
+	<Field name="VarDatatype" type="java.lang.String"><![CDATA[A]]></Field>
+	<Field name="VarLongValue" type="java.lang.String">null</Field>
+	<Field name="VarName" type="java.lang.String"><![CDATA[INEO.V044_DatDonATraiter_FinJour_V0_1]]></Field>
+	<Field name="VarParam" type="java.lang.String"><![CDATA[1]]></Field>
+	<Field name="VarParamOrder" type="com.sunopsis.sql.DbInt"><![CDATA[2]]></Field>
+</Object>
+<Object class="com.sunopsis.dwg.dbobj.SnpExpTxtHeader">
+		<Field name="GlobalId" type="java.lang.String"><![CDATA[36dc4f57-b3cf-47f4-9e13-75e8fb3a8ac9]]></Field>
+	<Field name="ITxt" type="com.sunopsis.sql.DbInt"><![CDATA[224915442]]></Field>
+	<Field name="Txt" type="java.lang.String"><![CDATA[Contient la date de fin de journée des données à traiter au format YYYY-MM-DD 23:59:59.000
+]]></Field>
+</Object>
+<Object class="com.sunopsis.dwg.dbobj.SnpScenStep">
+		<Field name="BrpId" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="CleanupOnError" type="java.lang.String">null</Field>
+	<Field name="ContextCode" type="java.lang.String">null</Field>
+	<Field name="FContextCode" type="java.lang.String">null</Field>
+	<Field name="GenInfo" type="java.lang.String">null</Field>
+	<Field name="GlobalId" type="java.lang.String"><![CDATA[9c05a516-8558-408c-b026-24df36c1d1b8]]></Field>
+	<Field name="IndLogMethod" type="java.lang.String"><![CDATA[Y]]></Field>
+	<Field name="ITxtVarValue" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="JagentLschemaName" type="java.lang.String">null</Field>
+	<Field name="KoExit" type="java.lang.String"><![CDATA[1]]></Field>
+	<Field name="KoExitCode" type="java.lang.String">null</Field>
+	<Field name="KoNextStep" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="KoRetry" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="KoRetryInterv" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="LschemaName" type="java.lang.String">null</Field>
+	<Field name="MaxErr" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="MaxErrPrct" type="java.lang.String">null</Field>
+	<Field name="ModCode" type="java.lang.String">null</Field>
+	<Field name="Nno" type="com.sunopsis.sql.DbInt"><![CDATA[0]]></Field>
+	<Field name="OkExit" type="java.lang.String"><![CDATA[0]]></Field>
+	<Field name="OkExitCode" type="java.lang.String"><![CDATA[0]]></Field>
+	<Field name="OkNextStep" type="com.sunopsis.sql.DbInt"><![CDATA[1]]></Field>
+	<Field name="ResName" type="java.lang.String">null</Field>
+	<Field name="ScenNo" type="com.sunopsis.sql.DbInt"><![CDATA[1626559]]></Field>
+	<Field name="StepName" type="java.lang.String"><![CDATA[IOR.T003.ref_inittracechgt.V0_1]]></Field>
+	<Field name="StepType" type="java.lang.String"><![CDATA[T]]></Field>
+	<Field name="TableName" type="java.lang.String">null</Field>
+	<Field name="VarIncr" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="VarLongValue" type="java.lang.String">null</Field>
+	<Field name="VarName" type="java.lang.String">null</Field>
+	<Field name="VarOp" type="java.lang.String">null</Field>
+</Object>
+<Object class="com.sunopsis.dwg.dbobj.SnpScenTask">
+		<Field name="BrpId" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="ColConnectId" type="java.lang.String">null</Field>
+	<Field name="ColContextCode" type="java.lang.String">null</Field>
+	<Field name="ColEncKey" type="java.lang.String">null</Field>
+	<Field name="ColEncKeyVect" type="java.lang.String">null</Field>
+	<Field name="ColIndCommit" type="java.lang.String">null</Field>
+	<Field name="ColIndEnc" type="java.lang.String">null</Field>
+	<Field name="ColIsolLevel" type="java.lang.String">null</Field>
+	<Field name="ColLschemaName" type="java.lang.String">null</Field>
+	<Field name="ColTechIntName" type="java.lang.String"><![CDATA[MICROSOFT_SQL_SERVER]]></Field>
+	<Field name="ColTxt" type="java.lang.String">null</Field>
+	<Field name="DefConnectId" type="java.lang.String">null</Field>
+	<Field name="DefContextCode" type="java.lang.String">null</Field>
+	<Field name="DefEncKey" type="java.lang.String">null</Field>
+	<Field name="DefEncKeyVect" type="java.lang.String">null</Field>
+	<Field name="DefIndCommit" type="java.lang.String">null</Field>
+	<Field name="DefIndEnc" type="java.lang.String">null</Field>
+	<Field name="DefIsolLevel" type="java.lang.String">null</Field>
+	<Field name="DefLschemaName" type="java.lang.String"><![CDATA[MSSQL_DWH]]></Field>
+	<Field name="DefTechIntName" type="java.lang.String"><![CDATA[MICROSOFT_SQL_SERVER]]></Field>
+	<Field name="DefTxt" type="java.lang.String"><![CDATA[update	<?=odiRef.getObjectName("L", "PWTTRE", "MSSQL_DWH", "D") ?>
+set	ID_DET_TRT_ALI = <?=odiRef.getSession("SESS_NO") ?>,
+	DA_DON_A_TRT = isnull(DA_FIN_DEL_FOR, dbo.GETDATE_Batch(getdate()))
+where	LB_NOM_SCN_SUN = '<?=odiRef.getSession("SESS_NAME") ?>';]]></Field>
+	<Field name="ExeChannel" type="java.lang.String"><![CDATA[J]]></Field>
+	<Field name="GlobalId" type="java.lang.String"><![CDATA[d0cb4f4c-de3a-42a2-b9d9-ff6e72e5fcaf]]></Field>
+	<Field name="IndErr" type="java.lang.String"><![CDATA[0]]></Field>
+	<Field name="IndLogFinalCmd" type="java.lang.String">null</Field>
+	<Field name="IndLogMethod" type="java.lang.String">null</Field>
+	<Field name="IndLogNb" type="java.lang.String"><![CDATA[U]]></Field>
+	<Field name="LogLevDet" type="java.lang.String"><![CDATA[3]]></Field>
+	<Field name="MapTaskType" type="java.lang.String">null</Field>
+	<Field name="Nno" type="com.sunopsis.sql.DbInt"><![CDATA[0]]></Field>
+	<Field name="OrdTrt" type="com.sunopsis.sql.DbInt"><![CDATA[0]]></Field>
+	<Field name="ParScenTaskNo" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="ScenNo" type="com.sunopsis.sql.DbInt"><![CDATA[1626559]]></Field>
+	<Field name="ScenTaskNo" type="com.sunopsis.sql.DbInt"><![CDATA[1]]></Field>
+	<Field name="TaskName1" type="java.lang.String"><![CDATA[Procédure]]></Field>
+	<Field name="TaskName2" type="java.lang.String"><![CDATA[IOR.T003.ref_inittracechgt.V0_1]]></Field>
+	<Field name="TaskName3" type="java.lang.String"><![CDATA[Maj dernier trt lancé]]></Field>
+	<Field name="TaskType" type="java.lang.String"><![CDATA[S]]></Field>
+</Object>
+<Object class="com.sunopsis.dwg.dbobj.SnpScenTask">
+		<Field name="BrpId" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="ColConnectId" type="java.lang.String">null</Field>
+	<Field name="ColContextCode" type="java.lang.String">null</Field>
+	<Field name="ColEncKey" type="java.lang.String">null</Field>
+	<Field name="ColEncKeyVect" type="java.lang.String">null</Field>
+	<Field name="ColIndCommit" type="java.lang.String">null</Field>
+	<Field name="ColIndEnc" type="java.lang.String">null</Field>
+	<Field name="ColIsolLevel" type="java.lang.String">null</Field>
+	<Field name="ColLschemaName" type="java.lang.String">null</Field>
+	<Field name="ColTechIntName" type="java.lang.String"><![CDATA[MICROSOFT_SQL_SERVER]]></Field>
+	<Field name="ColTxt" type="java.lang.String">null</Field>
+	<Field name="DefConnectId" type="java.lang.String">null</Field>
+	<Field name="DefContextCode" type="java.lang.String">null</Field>
+	<Field name="DefEncKey" type="java.lang.String">null</Field>
+	<Field name="DefEncKeyVect" type="java.lang.String">null</Field>
+	<Field name="DefIndCommit" type="java.lang.String">null</Field>
+	<Field name="DefIndEnc" type="java.lang.String">null</Field>
+	<Field name="DefIsolLevel" type="java.lang.String">null</Field>
+	<Field name="DefLschemaName" type="java.lang.String"><![CDATA[MSSQL_DWH]]></Field>
+	<Field name="DefTechIntName" type="java.lang.String"><![CDATA[MICROSOFT_SQL_SERVER]]></Field>
+	<Field name="DefTxt" type="java.lang.String"><![CDATA[insert into <?=odiRef.getObjectName("L", "PWTSDC", "MSSQL_DWH", "D") ?> (
+	LB_NOM_SCN_SUN,   
+	ID_TRT_ALI,                       
+	NB_VER_SCN_SUN,       
+	LB_STA_TRT,
+	DA_DEB_TRT,
+	NO_SEQ,           
+	DA_DON_TRT,           
+	DA_DEB_DEL_EXT
+)       
+select	LB_NOM_SCN_SUN, 
+	<?=odiRef.getSession("SESS_NO") ?>, 
+	'<?=odiRef.getSession("SCEN_VERSION") ?>',
+	'KO', 
+	getDate(),
+	NO_SEQ,
+	DA_DON_A_TRT,
+	DA_DEB_DEL_TRT 
+from	<?=odiRef.getObjectName("L", "PWTTRE", "MSSQL_DWH", "D") ?>
+where	LB_NOM_SCN_SUN = '<?=odiRef.getSession("SESS_NAME") ?>'
+]]></Field>
+	<Field name="ExeChannel" type="java.lang.String"><![CDATA[J]]></Field>
+	<Field name="GlobalId" type="java.lang.String"><![CDATA[db7f4f25-3788-406a-98b5-3fd2b1288b79]]></Field>
+	<Field name="IndErr" type="java.lang.String"><![CDATA[0]]></Field>
+	<Field name="IndLogFinalCmd" type="java.lang.String">null</Field>
+	<Field name="IndLogMethod" type="java.lang.String">null</Field>
+	<Field name="IndLogNb" type="java.lang.String"><![CDATA[I]]></Field>
+	<Field name="LogLevDet" type="java.lang.String"><![CDATA[3]]></Field>
+	<Field name="MapTaskType" type="java.lang.String">null</Field>
+	<Field name="Nno" type="com.sunopsis.sql.DbInt"><![CDATA[0]]></Field>
+	<Field name="OrdTrt" type="com.sunopsis.sql.DbInt"><![CDATA[20]]></Field>
+	<Field name="ParScenTaskNo" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="ScenNo" type="com.sunopsis.sql.DbInt"><![CDATA[1626559]]></Field>
+	<Field name="ScenTaskNo" type="com.sunopsis.sql.DbInt"><![CDATA[2]]></Field>
+	<Field name="TaskName1" type="java.lang.String"><![CDATA[Procédure]]></Field>
+	<Field name="TaskName2" type="java.lang.String"><![CDATA[IOR.T003.ref_inittracechgt.V0_1]]></Field>
+	<Field name="TaskName3" type="java.lang.String"><![CDATA[Insert suivi traitement]]></Field>
+	<Field name="TaskType" type="java.lang.String"><![CDATA[S]]></Field>
+</Object>
+<Object class="com.sunopsis.dwg.dbobj.SnpScenTask">
+		<Field name="BrpId" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="ColConnectId" type="java.lang.String">null</Field>
+	<Field name="ColContextCode" type="java.lang.String">null</Field>
+	<Field name="ColEncKey" type="java.lang.String">null</Field>
+	<Field name="ColEncKeyVect" type="java.lang.String">null</Field>
+	<Field name="ColIndCommit" type="java.lang.String">null</Field>
+	<Field name="ColIndEnc" type="java.lang.String">null</Field>
+	<Field name="ColIsolLevel" type="java.lang.String">null</Field>
+	<Field name="ColLschemaName" type="java.lang.String">null</Field>
+	<Field name="ColTechIntName" type="java.lang.String"><![CDATA[MICROSOFT_SQL_SERVER]]></Field>
+	<Field name="ColTxt" type="java.lang.String">null</Field>
+	<Field name="DefConnectId" type="java.lang.String">null</Field>
+	<Field name="DefContextCode" type="java.lang.String">null</Field>
+	<Field name="DefEncKey" type="java.lang.String">null</Field>
+	<Field name="DefEncKeyVect" type="java.lang.String">null</Field>
+	<Field name="DefIndCommit" type="java.lang.String">null</Field>
+	<Field name="DefIndEnc" type="java.lang.String">null</Field>
+	<Field name="DefIsolLevel" type="java.lang.String">null</Field>
+	<Field name="DefLschemaName" type="java.lang.String"><![CDATA[MSSQL_DWH]]></Field>
+	<Field name="DefTechIntName" type="java.lang.String"><![CDATA[MICROSOFT_SQL_SERVER]]></Field>
+	<Field name="DefTxt" type="java.lang.String"><![CDATA[insert into <?=odiRef.getObjectName("L", "PWTSPF", "MSSQL_DWH", "D") ?> (
+	LB_NOM_SCN_SUN,
+	CD_TRT_ALI_SRC,   
+	ID_TRT_ALI,
+	LB_NOM_FIC_CHG,                       
+	LB_STA_CHG
+)       
+select	LB_NOM_SCN_SUN, 
+	CD_TRT_ALI_SRC,
+	<?=odiRef.getSession("SESS_NO") ?>,
+	LB_NOM_FIC,
+	'KO'
+from	<?=odiRef.getObjectName("L", "PWTCHE", "MSSQL_DWH", "D") ?>
+where	LB_NOM_SCN_SUN = '<?=odiRef.getSession("SESS_NAME") ?>']]></Field>
+	<Field name="ExeChannel" type="java.lang.String"><![CDATA[J]]></Field>
+	<Field name="GlobalId" type="java.lang.String"><![CDATA[22796ddd-9fea-441d-b811-367cad46b891]]></Field>
+	<Field name="IndErr" type="java.lang.String"><![CDATA[0]]></Field>
+	<Field name="IndLogFinalCmd" type="java.lang.String">null</Field>
+	<Field name="IndLogMethod" type="java.lang.String">null</Field>
+	<Field name="IndLogNb" type="java.lang.String"><![CDATA[I]]></Field>
+	<Field name="LogLevDet" type="java.lang.String"><![CDATA[3]]></Field>
+	<Field name="MapTaskType" type="java.lang.String">null</Field>
+	<Field name="Nno" type="com.sunopsis.sql.DbInt"><![CDATA[0]]></Field>
+	<Field name="OrdTrt" type="com.sunopsis.sql.DbInt"><![CDATA[30]]></Field>
+	<Field name="ParScenTaskNo" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="ScenNo" type="com.sunopsis.sql.DbInt"><![CDATA[1626559]]></Field>
+	<Field name="ScenTaskNo" type="com.sunopsis.sql.DbInt"><![CDATA[3]]></Field>
+	<Field name="TaskName1" type="java.lang.String"><![CDATA[Procédure]]></Field>
+	<Field name="TaskName2" type="java.lang.String"><![CDATA[IOR.T003.ref_inittracechgt.V0_1]]></Field>
+	<Field name="TaskName3" type="java.lang.String"><![CDATA[insert suivi par fichier]]></Field>
+	<Field name="TaskType" type="java.lang.String"><![CDATA[S]]></Field>
+</Object>
+<Object class="com.sunopsis.dwg.dbobj.SnpScenStep">
+		<Field name="BrpId" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="CleanupOnError" type="java.lang.String">null</Field>
+	<Field name="ContextCode" type="java.lang.String">null</Field>
+	<Field name="FContextCode" type="java.lang.String">null</Field>
+	<Field name="GenInfo" type="java.lang.String">null</Field>
+	<Field name="GlobalId" type="java.lang.String"><![CDATA[07c9c04c-3d7b-40a1-b543-3964d3c94b85]]></Field>
+	<Field name="IndLogMethod" type="java.lang.String"><![CDATA[Y]]></Field>
+	<Field name="ITxtVarValue" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="JagentLschemaName" type="java.lang.String">null</Field>
+	<Field name="KoExit" type="java.lang.String"><![CDATA[1]]></Field>
+	<Field name="KoExitCode" type="java.lang.String">null</Field>
+	<Field name="KoNextStep" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="KoRetry" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="KoRetryInterv" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="LschemaName" type="java.lang.String">null</Field>
+	<Field name="MaxErr" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="MaxErrPrct" type="java.lang.String">null</Field>
+	<Field name="ModCode" type="java.lang.String">null</Field>
+	<Field name="Nno" type="com.sunopsis.sql.DbInt"><![CDATA[1]]></Field>
+	<Field name="OkExit" type="java.lang.String"><![CDATA[0]]></Field>
+	<Field name="OkExitCode" type="java.lang.String"><![CDATA[0]]></Field>
+	<Field name="OkNextStep" type="com.sunopsis.sql.DbInt"><![CDATA[2]]></Field>
+	<Field name="ResName" type="java.lang.String">null</Field>
+	<Field name="ScenNo" type="com.sunopsis.sql.DbInt"><![CDATA[1626559]]></Field>
+	<Field name="StepName" type="java.lang.String"><![CDATA[V044_DatDonATraiter_FinJour_V0_1]]></Field>
+	<Field name="StepType" type="java.lang.String"><![CDATA[V]]></Field>
+	<Field name="TableName" type="java.lang.String">null</Field>
+	<Field name="VarIncr" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="VarLongValue" type="java.lang.String">null</Field>
+	<Field name="VarName" type="java.lang.String"><![CDATA[INEO.V044_DatDonATraiter_FinJour_V0_1]]></Field>
+	<Field name="VarOp" type="java.lang.String"><![CDATA[=]]></Field>
+</Object>
+<Object class="com.sunopsis.dwg.dbobj.SnpScenTask">
+		<Field name="BrpId" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="ColConnectId" type="java.lang.String">null</Field>
+	<Field name="ColContextCode" type="java.lang.String">null</Field>
+	<Field name="ColEncKey" type="java.lang.String">null</Field>
+	<Field name="ColEncKeyVect" type="java.lang.String">null</Field>
+	<Field name="ColIndCommit" type="java.lang.String">null</Field>
+	<Field name="ColIndEnc" type="java.lang.String">null</Field>
+	<Field name="ColIsolLevel" type="java.lang.String">null</Field>
+	<Field name="ColLschemaName" type="java.lang.String">null</Field>
+	<Field name="ColTechIntName" type="java.lang.String">null</Field>
+	<Field name="ColTxt" type="java.lang.String">null</Field>
+	<Field name="DefConnectId" type="java.lang.String">null</Field>
+	<Field name="DefContextCode" type="java.lang.String">null</Field>
+	<Field name="DefEncKey" type="java.lang.String">null</Field>
+	<Field name="DefEncKeyVect" type="java.lang.String">null</Field>
+	<Field name="DefIndCommit" type="java.lang.String">null</Field>
+	<Field name="DefIndEnc" type="java.lang.String">null</Field>
+	<Field name="DefIsolLevel" type="java.lang.String">null</Field>
+	<Field name="DefLschemaName" type="java.lang.String"><![CDATA[MSSQL_DWH]]></Field>
+	<Field name="DefTechIntName" type="java.lang.String">null</Field>
+	<Field name="DefTxt" type="java.lang.String"><![CDATA[select	
+dateadd( ss, -1, convert(datetime, DATEADD(dd, 1,  convert(date,DA_DON_A_TRT,121))))
+from 	dbo.PWTTRE
+where 	LB_NOM_SCN_SUN='<?=odiRef.getSession("SESS_NAME") ?>'
+]]></Field>
+	<Field name="ExeChannel" type="java.lang.String">null</Field>
+	<Field name="GlobalId" type="java.lang.String"><![CDATA[c2887a83-c46c-4201-adcb-77640785b200]]></Field>
+	<Field name="IndErr" type="java.lang.String">null</Field>
+	<Field name="IndLogFinalCmd" type="java.lang.String">null</Field>
+	<Field name="IndLogMethod" type="java.lang.String">null</Field>
+	<Field name="IndLogNb" type="java.lang.String">null</Field>
+	<Field name="LogLevDet" type="java.lang.String"><![CDATA[3]]></Field>
+	<Field name="MapTaskType" type="java.lang.String">null</Field>
+	<Field name="Nno" type="com.sunopsis.sql.DbInt"><![CDATA[1]]></Field>
+	<Field name="OrdTrt" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="ParScenTaskNo" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="ScenNo" type="com.sunopsis.sql.DbInt"><![CDATA[1626559]]></Field>
+	<Field name="ScenTaskNo" type="com.sunopsis.sql.DbInt"><![CDATA[4]]></Field>
+	<Field name="TaskName1" type="java.lang.String"><![CDATA[Variable]]></Field>
+	<Field name="TaskName2" type="java.lang.String"><![CDATA[V044_DatDonATraiter_FinJour_V0_1]]></Field>
+	<Field name="TaskName3" type="java.lang.String"><![CDATA[]]></Field>
+	<Field name="TaskType" type="java.lang.String"><![CDATA[V]]></Field>
+</Object>
+<Object class="com.sunopsis.dwg.dbobj.SnpScenStep">
+		<Field name="BrpId" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="CleanupOnError" type="java.lang.String">null</Field>
+	<Field name="ContextCode" type="java.lang.String">null</Field>
+	<Field name="FContextCode" type="java.lang.String">null</Field>
+	<Field name="GenInfo" type="java.lang.String">null</Field>
+	<Field name="GlobalId" type="java.lang.String"><![CDATA[e4380fec-0930-499d-9b93-0913f6b68d95]]></Field>
+	<Field name="IndLogMethod" type="java.lang.String"><![CDATA[Y]]></Field>
+	<Field name="ITxtVarValue" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="JagentLschemaName" type="java.lang.String">null</Field>
+	<Field name="KoExit" type="java.lang.String"><![CDATA[1]]></Field>
+	<Field name="KoExitCode" type="java.lang.String">null</Field>
+	<Field name="KoNextStep" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="KoRetry" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="KoRetryInterv" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="LschemaName" type="java.lang.String">null</Field>
+	<Field name="MaxErr" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="MaxErrPrct" type="java.lang.String">null</Field>
+	<Field name="ModCode" type="java.lang.String">null</Field>
+	<Field name="Nno" type="com.sunopsis.sql.DbInt"><![CDATA[2]]></Field>
+	<Field name="OkExit" type="java.lang.String"><![CDATA[0]]></Field>
+	<Field name="OkExitCode" type="java.lang.String"><![CDATA[0]]></Field>
+	<Field name="OkNextStep" type="com.sunopsis.sql.DbInt"><![CDATA[3]]></Field>
+	<Field name="ResName" type="java.lang.String">null</Field>
+	<Field name="ScenNo" type="com.sunopsis.sql.DbInt"><![CDATA[1626559]]></Field>
+	<Field name="StepName" type="java.lang.String"><![CDATA[V_LIGIS_BAUX_NB_MOIS_RECALCUL]]></Field>
+	<Field name="StepType" type="java.lang.String"><![CDATA[VE]]></Field>
+	<Field name="TableName" type="java.lang.String">null</Field>
+	<Field name="VarIncr" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="VarLongValue" type="java.lang.String"><![CDATA[4]]></Field>
+	<Field name="VarName" type="java.lang.String"><![CDATA[INEO.V_LIGIS_BAUX_NB_MOIS_RECALCUL]]></Field>
+	<Field name="VarOp" type="java.lang.String"><![CDATA[=]]></Field>
+</Object>
+<Object class="com.sunopsis.dwg.dbobj.SnpScenTask">
+		<Field name="BrpId" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="ColConnectId" type="java.lang.String">null</Field>
+	<Field name="ColContextCode" type="java.lang.String">null</Field>
+	<Field name="ColEncKey" type="java.lang.String">null</Field>
+	<Field name="ColEncKeyVect" type="java.lang.String">null</Field>
+	<Field name="ColIndCommit" type="java.lang.String">null</Field>
+	<Field name="ColIndEnc" type="java.lang.String">null</Field>
+	<Field name="ColIsolLevel" type="java.lang.String">null</Field>
+	<Field name="ColLschemaName" type="java.lang.String">null</Field>
+	<Field name="ColTechIntName" type="java.lang.String">null</Field>
+	<Field name="ColTxt" type="java.lang.String">null</Field>
+	<Field name="DefConnectId" type="java.lang.String">null</Field>
+	<Field name="DefContextCode" type="java.lang.String">null</Field>
+	<Field name="DefEncKey" type="java.lang.String">null</Field>
+	<Field name="DefEncKeyVect" type="java.lang.String">null</Field>
+	<Field name="DefIndCommit" type="java.lang.String">null</Field>
+	<Field name="DefIndEnc" type="java.lang.String">null</Field>
+	<Field name="DefIsolLevel" type="java.lang.String">null</Field>
+	<Field name="DefLschemaName" type="java.lang.String">null</Field>
+	<Field name="DefTechIntName" type="java.lang.String">null</Field>
+	<Field name="DefTxt" type="java.lang.String">null</Field>
+	<Field name="ExeChannel" type="java.lang.String">null</Field>
+	<Field name="GlobalId" type="java.lang.String"><![CDATA[6cdac83d-5fbb-4b1f-a2cc-240c8755e2a5]]></Field>
+	<Field name="IndErr" type="java.lang.String">null</Field>
+	<Field name="IndLogFinalCmd" type="java.lang.String">null</Field>
+	<Field name="IndLogMethod" type="java.lang.String">null</Field>
+	<Field name="IndLogNb" type="java.lang.String">null</Field>
+	<Field name="LogLevDet" type="java.lang.String"><![CDATA[3]]></Field>
+	<Field name="MapTaskType" type="java.lang.String">null</Field>
+	<Field name="Nno" type="com.sunopsis.sql.DbInt"><![CDATA[2]]></Field>
+	<Field name="OrdTrt" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="ParScenTaskNo" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="ScenNo" type="com.sunopsis.sql.DbInt"><![CDATA[1626559]]></Field>
+	<Field name="ScenTaskNo" type="com.sunopsis.sql.DbInt"><![CDATA[5]]></Field>
+	<Field name="TaskName1" type="java.lang.String"><![CDATA[Variable]]></Field>
+	<Field name="TaskName2" type="java.lang.String"><![CDATA[V_LIGIS_BAUX_NB_MOIS_RECALCUL]]></Field>
+	<Field name="TaskName3" type="java.lang.String"><![CDATA[]]></Field>
+	<Field name="TaskType" type="java.lang.String"><![CDATA[V]]></Field>
+</Object>
+<Object class="com.sunopsis.dwg.dbobj.SnpScenStep">
+		<Field name="BrpId" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="CleanupOnError" type="java.lang.String">null</Field>
+	<Field name="ContextCode" type="java.lang.String">null</Field>
+	<Field name="FContextCode" type="java.lang.String">null</Field>
+	<Field name="GenInfo" type="java.lang.String">null</Field>
+	<Field name="GlobalId" type="java.lang.String"><![CDATA[94950d65-ee02-4d52-a7b4-596f9b666840]]></Field>
+	<Field name="IndLogMethod" type="java.lang.String"><![CDATA[Y]]></Field>
+	<Field name="ITxtVarValue" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="JagentLschemaName" type="java.lang.String">null</Field>
+	<Field name="KoExit" type="java.lang.String"><![CDATA[1]]></Field>
+	<Field name="KoExitCode" type="java.lang.String">null</Field>
+	<Field name="KoNextStep" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="KoRetry" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="KoRetryInterv" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="LschemaName" type="java.lang.String">null</Field>
+	<Field name="MaxErr" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="MaxErrPrct" type="java.lang.String">null</Field>
+	<Field name="ModCode" type="java.lang.String">null</Field>
+	<Field name="Nno" type="com.sunopsis.sql.DbInt"><![CDATA[3]]></Field>
+	<Field name="OkExit" type="java.lang.String"><![CDATA[0]]></Field>
+	<Field name="OkExitCode" type="java.lang.String"><![CDATA[0]]></Field>
+	<Field name="OkNextStep" type="com.sunopsis.sql.DbInt"><![CDATA[4]]></Field>
+	<Field name="ResName" type="java.lang.String">null</Field>
+	<Field name="ScenNo" type="com.sunopsis.sql.DbInt"><![CDATA[1626559]]></Field>
+	<Field name="StepName" type="java.lang.String"><![CDATA[IOM.MOLBAL_AUX.Calcl.V0_1]]></Field>
+	<Field name="StepType" type="java.lang.String"><![CDATA[T]]></Field>
+	<Field name="TableName" type="java.lang.String">null</Field>
+	<Field name="VarIncr" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="VarLongValue" type="java.lang.String">null</Field>
+	<Field name="VarName" type="java.lang.String">null</Field>
+	<Field name="VarOp" type="java.lang.String">null</Field>
+</Object>
+<Object class="com.sunopsis.dwg.dbobj.SnpScenTask">
+		<Field name="BrpId" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="ColConnectId" type="java.lang.String">null</Field>
+	<Field name="ColContextCode" type="java.lang.String">null</Field>
+	<Field name="ColEncKey" type="java.lang.String">null</Field>
+	<Field name="ColEncKeyVect" type="java.lang.String">null</Field>
+	<Field name="ColIndCommit" type="java.lang.String">null</Field>
+	<Field name="ColIndEnc" type="java.lang.String">null</Field>
+	<Field name="ColIsolLevel" type="java.lang.String">null</Field>
+	<Field name="ColLschemaName" type="java.lang.String">null</Field>
+	<Field name="ColTechIntName" type="java.lang.String">null</Field>
+	<Field name="ColTxt" type="java.lang.String">null</Field>
+	<Field name="DefConnectId" type="java.lang.String">null</Field>
+	<Field name="DefContextCode" type="java.lang.String">null</Field>
+	<Field name="DefEncKey" type="java.lang.String">null</Field>
+	<Field name="DefEncKeyVect" type="java.lang.String">null</Field>
+	<Field name="DefIndCommit" type="java.lang.String">null</Field>
+	<Field name="DefIndEnc" type="java.lang.String">null</Field>
+	<Field name="DefIsolLevel" type="java.lang.String">null</Field>
+	<Field name="DefLschemaName" type="java.lang.String"><![CDATA[MSSQL_ODS_FINANCE]]></Field>
+	<Field name="DefTechIntName" type="java.lang.String"><![CDATA[MICROSOFT_SQL_SERVER]]></Field>
+	<Field name="DefTxt" type="java.lang.String"><![CDATA[truncate table <?=odiRef.getCatalogName("MSSQL_ODS_FINANCE", "D") ?>.ods.MOLBAL_AUX;
+]]></Field>
+	<Field name="ExeChannel" type="java.lang.String"><![CDATA[J]]></Field>
+	<Field name="GlobalId" type="java.lang.String"><![CDATA[88bbda83-4041-4b32-9d69-0f0c7d255572]]></Field>
+	<Field name="IndErr" type="java.lang.String"><![CDATA[0]]></Field>
+	<Field name="IndLogFinalCmd" type="java.lang.String">null</Field>
+	<Field name="IndLogMethod" type="java.lang.String">null</Field>
+	<Field name="IndLogNb" type="java.lang.String">null</Field>
+	<Field name="LogLevDet" type="java.lang.String"><![CDATA[3]]></Field>
+	<Field name="MapTaskType" type="java.lang.String">null</Field>
+	<Field name="Nno" type="com.sunopsis.sql.DbInt"><![CDATA[3]]></Field>
+	<Field name="OrdTrt" type="com.sunopsis.sql.DbInt"><![CDATA[50]]></Field>
+	<Field name="ParScenTaskNo" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="ScenNo" type="com.sunopsis.sql.DbInt"><![CDATA[1626559]]></Field>
+	<Field name="ScenTaskNo" type="com.sunopsis.sql.DbInt"><![CDATA[6]]></Field>
+	<Field name="TaskName1" type="java.lang.String"><![CDATA[Procédure]]></Field>
+	<Field name="TaskName2" type="java.lang.String"><![CDATA[IOM.MOLBAL_AUX.Calcl.V0_1]]></Field>
+	<Field name="TaskName3" type="java.lang.String"><![CDATA[Truncate des tables]]></Field>
+	<Field name="TaskType" type="java.lang.String"><![CDATA[S]]></Field>
+</Object>
+<Object class="com.sunopsis.dwg.dbobj.SnpScenTask">
+		<Field name="BrpId" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="ColConnectId" type="java.lang.String">null</Field>
+	<Field name="ColContextCode" type="java.lang.String">null</Field>
+	<Field name="ColEncKey" type="java.lang.String">null</Field>
+	<Field name="ColEncKeyVect" type="java.lang.String">null</Field>
+	<Field name="ColIndCommit" type="java.lang.String">null</Field>
+	<Field name="ColIndEnc" type="java.lang.String">null</Field>
+	<Field name="ColIsolLevel" type="java.lang.String">null</Field>
+	<Field name="ColLschemaName" type="java.lang.String">null</Field>
+	<Field name="ColTechIntName" type="java.lang.String">null</Field>
+	<Field name="ColTxt" type="java.lang.String">null</Field>
+	<Field name="DefConnectId" type="java.lang.String">null</Field>
+	<Field name="DefContextCode" type="java.lang.String">null</Field>
+	<Field name="DefEncKey" type="java.lang.String">null</Field>
+	<Field name="DefEncKeyVect" type="java.lang.String">null</Field>
+	<Field name="DefIndCommit" type="java.lang.String">null</Field>
+	<Field name="DefIndEnc" type="java.lang.String">null</Field>
+	<Field name="DefIsolLevel" type="java.lang.String">null</Field>
+	<Field name="DefLschemaName" type="java.lang.String"><![CDATA[MSSQL_ODS_FINANCE]]></Field>
+	<Field name="DefTechIntName" type="java.lang.String"><![CDATA[MICROSOFT_SQL_SERVER]]></Field>
+	<Field name="DefTxt" type="java.lang.String"><![CDATA[/*
+ Tâche 2 - Calcul des balances auxiliaires
+
+ Fenêtre de calcul, pilotée par PWTTRE (ligne du scénario) :
+   période de fin   = dernier mois clos à la date des données à traiter (DA_DON_A_TRT)
+   période de début = la plus ancienne des deux :
+                        - les V_BAX_NB_MOIS_RECALCUL derniers mois (2 par défaut)
+                        - le dernier mois clos au dernier traitement réussi (DA_DEB_DEL_TRT)
+   point de départ  = soldes de MWLBAL_AUX sur le mois précédant la période de début
+ Reculer DA_DEB_DEL_TRT dans PWTTRE avant le lancement élargit donc la fenêtre (reprise).
+
+ Les soldes sont chaînés de mois en mois comme dans m_bala.sql :
+   solde début  = solde début N-1 + mouvement N-1
+   mouvements   = cumul depuis janvier (remis à zéro en janvier)
+   solde fin    = solde fin N-1 + mouvement N, porté au débit ou au crédit
+   une ligne présente en N-1 est reportée en N, même sans mouvement
+ Ces règles étant des cumuls, tous les mois de la fenêtre sont calculés en une
+ seule requête (sommes cumulées), sans boucle par période. 
+*/
+
+-- Date du jour Ligis (m_bala.sql : @dtjour)
+declare @dtjour varchar(10) = (
+    select TAB_LIB1
+    from <?=odiRef.getObjectName("L", "PITLIG_TABLEREF", "MSSQL_STAGING", "D") ?>
+    where TAB_LANGUE = '1' and TAB_NUM = '800' and TAB_CODE = 'DTJOUR'
+);
+
+-- Période en cours (m_bala.sql : @dtper)
+declare @dtper varchar(10) = (
+select max(t.DTFIN)
+  from <?=odiRef.getObjectName("L", "OWT_CALENDRIER_TRAITEMENTS", "MSSQL_DWH", "D") ?>  d 
+ inner join <?=odiRef.getObjectName("L", "OWT_CALENDRIER_TRAITEMENTS_DATE", "MSSQL_DWH", "D") ?> t on d.CALENDRIER_ID = t.id
+    where d.code = '30' 
+      and t.DTFIN <= @dtjour
+      and t.DD_VAL <= CONVERT(datetime, '#INEO.V044_DatDonATraiter_FinJour_V0_1', 121)
+      and t.DF_VAL > CONVERT(datetime, '#INEO.V044_DatDonATraiter_FinJour_V0_1', 121)
+      and t.FL_SUP = 0
+      and d.DD_VAL <= CONVERT(datetime, '#INEO.V044_DatDonATraiter_FinJour_V0_1', 121)
+      and d.DF_VAL > CONVERT(datetime, '#INEO.V044_DatDonATraiter_FinJour_V0_1', 121)
+      and d.FL_SUP = 0
+);
+
+-- Mois calculés (m_bala.sql : #Boucle) et point de départ (m_bala.sql : @hgl_code_prec)
+declare @fin    date = eomonth(@dtper);
+declare @debut  date = eomonth(@fin, 1 - #INEO.V_LIGIS_BAUX_NB_MOIS_RECALCUL);
+declare @depart date = eomonth(@debut, -1);
+
+with
+-- Périodes à calculer (fins de mois)
+PERIODE as (
+    select @debut as DT
+    union all
+    select eomonth(DT, 1) from PERIODE where DT < @fin
+),
+
+-- Sociétés et activités traitées (DECOMPTE_PARAM 515, comme m_bala.sql)
+SOCIETE as (
+    select distinct
+           DPA.DPA_CODE    collate database_default as SOCIETE,
+           DPA.DPA_CHAINE2 collate database_default as ACTIVITE
+    from <?=odiRef.getObjectName("L", "PITLIG_DECOMPTE_PARAM", "MSSQL_STAGING", "D") ?> as DPA
+    where DPA.DPA_NUM = '515'
+      and DPA.DPA_LANGUE = '1'
+      and DPA.DPA_CODE <> '*'
+),
+
+-- Écritures de la fenêtre pour les sociétés traitées
+ECRITURE as (
+    select P.DT,
+           S.SOCIETE,
+           S.ACTIVITE,
+           H.compte     collate database_default as COMPTE,
+           H.sens       collate database_default as SENS,
+           H.montant                             as MONTANT,
+           H.typeEntite collate database_default as TYPE_ENTITE,
+           H.codeTiers  collate database_default as CODE_TIERS,
+           H.affaire    collate database_default as AFFAIRE,
+           H.pret       collate database_default as PRET
+    from <?=odiRef.getObjectName("L", "OWT_HISTOGL", "MSSQL_DWH", "D") ?> as H
+    inner join PERIODE P
+            on H.codePer = convert(char(8), P.DT, 112)
+    inner join SOCIETE S
+            on S.SOCIETE = H.societe collate database_default
+    where H.DD_VAL <= CONVERT(datetime, '#INEO.V044_DatDonATraiter_FinJour_V0_1', 121)
+      and H.DF_VAL > CONVERT(datetime, '#INEO.V044_DatDonATraiter_FinJour_V0_1', 121)
+      and H.FL_SUP = 0
+),
+
+-- Les 7 regroupements de m_bala.sql, listes de comptes inchangées
+MVT_LIGNE as (
+    -- SCC - axe 2 - compte / prêt
+    select DT, '2' as AXE, 'P' as TYPE_ENT, SOCIETE, COMPTE,
+           '' as AFFAIRE, isnull(PRET, '') as PRET, '' as TYPE_TIERS, '' as CODE_TIERS, SENS, MONTANT
+    from ECRITURE
+    where ACTIVITE = 'SCC'
+      and COMPTE in ('29120001','29120002','29120003','29120004','29120005','29120010',
+                     '38895100','38895200','38895300','53105000','53112000','53114000',
+                     '60990003','70280000','53106000','53112100','53114100',
+                     '99000199','99000299','a00011','a00012','a00061','c00011','c00012',
+                     'd00011','d00012','d00013','d00014','e00001','e00002','n00011')
+    union all
+    -- SCC - axe 2 - compte / prêt / tiers
+    select DT, '2', 'T', SOCIETE, COMPTE,
+           '', isnull(PRET, ''), isnull(TYPE_ENTITE, ''), isnull(CODE_TIERS, ''), SENS, MONTANT
+    from ECRITURE
+    where ACTIVITE = 'SCC'
+      and TYPE_ENTITE is not null
+      and COMPTE in ('29120001','29120002','29120003','29120004','29120005','29120010',
+                     '38895100','38895200','38895300','53105000','53112000','53114000',
+                     '60990003','70280000','53106000','53112100','53114100',
+                     '99000199','99000299','a00011','a00012','a00061','c00011','c00012',
+                     'd00011','d00012','d00013','d00014','e00001','e00002','n00011')
+    union all
+    -- SCC - axe 3 - compte / tiers (fournisseur, gestionnaire, emprunteur)
+    select DT, '3', 'T', SOCIETE, COMPTE,
+           '', '', isnull(TYPE_ENTITE, ''), isnull(CODE_TIERS, ''), SENS, MONTANT
+    from ECRITURE
+    where ACTIVITE = 'SCC'
+      and COMPTE in ('36169902','36169903','36564001','36564002','36564003',
+                     '36569901','36569902','36569903')
+    union all
+    -- SCT - axe 2 - affaire / créance
+    select DT, '2', 'C', SOCIETE, COMPTE,
+           isnull(AFFAIRE, ''), isnull(PRET, ''), '', '', SENS, MONTANT
+    from ECRITURE
+    where ACTIVITE = 'SCT'
+      and COMPTE in ('36169710','36169700')
+    union all
+    -- SCT - axe 2 - prestataire
+    select DT, '2', 'T', SOCIETE, COMPTE,
+           '', '', isnull(TYPE_ENTITE, ''), isnull(CODE_TIERS, ''), SENS, MONTANT
+    from ECRITURE
+    where ACTIVITE = 'SCT'
+      and COMPTE in ('36564001','36569801','36569802','36569803')
+    union all
+    -- SCT - axe 2 - gestionnaire
+    select DT, '2', 'G', SOCIETE, COMPTE,
+           '', '', isnull(TYPE_ENTITE, ''), isnull(CODE_TIERS, ''), SENS, MONTANT
+    from ECRITURE
+    where ACTIVITE = 'SCT'
+      and COMPTE in ('36564002')
+    union all
+    -- SCT - axe 2 - débiteur / bénéficiaire final
+    select DT, '2', 'T', SOCIETE, COMPTE,
+           '', '', isnull(TYPE_ENTITE, ''), isnull(CODE_TIERS, ''), SENS, MONTANT
+    from ECRITURE
+    where ACTIVITE = 'SCT'
+      and COMPTE in ('36564003')
+),
+
+-- Mouvements de chaque période
+MVT as (
+    select DT, AXE, SOCIETE, COMPTE, AFFAIRE, PRET, TYPE_TIERS, CODE_TIERS,
+           round(sum(case SENS when 'D' then MONTANT else 0 end), 2) as PER_DB,
+           round(sum(case SENS when 'C' then MONTANT else 0 end), 2) as PER_CR
+    from MVT_LIGNE
+    group by DT, AXE, TYPE_ENT, SOCIETE, COMPTE, AFFAIRE, PRET, TYPE_TIERS, CODE_TIERS
+),
+
+-- Point de départ : soldes du mois précédant la fenêtre, déjà dans MWLBAL_AUX
+DEPART as (
+    select B.CD_TYP_AXE     as AXE,
+           B.CD_STE_CLI_CTX as SOCIETE,
+           B.CD_COMPTE      as COMPTE,
+           B.CD_AFR_CTX     as AFFAIRE,
+           B.CD_CRC_CTX     as PRET,
+           B.CD_TYP_TIERS   as TYPE_TIERS,
+           B.CD_TIERS       as CODE_TIERS,
+           B.MT_DEBIT_SLD_DEB  as SDEB_DB, B.MT_CREDIT_SLD_DEB as SDEB_CR,
+           B.MT_DEBIT_SLD_FIN  as SFIN_DB, B.MT_CREDIT_SLD_FIN as SFIN_CR,
+           B.MT_DEBIT_MEN      as PER_DB,  B.MT_CREDIT_MEN     as PER_CR,
+           B.MT_DEBIT_ANN      as MVT_DB,  B.MT_CREDIT_ANN     as MVT_CR
+    from <?=odiRef.getObjectName("L", "MWLBAL_AUX", "MSSQL_DWH_FINANCE", "D") ?> as B
+    where B.DT_PER = cast(convert(char(8), @depart, 112) as numeric(8, 0))
+      and exists (select 1 from SOCIETE S where S.SOCIETE = B.CD_STE_CLI_CTX)
+),
+
+-- Lignes à produire : toute ligne du point de départ est reportée sur chaque mois ;
+-- une nouvelle ligne existe à partir de son premier mouvement
+CLE as (
+    select AXE, SOCIETE, COMPTE, AFFAIRE, PRET, TYPE_TIERS, CODE_TIERS, min(DT_PREMIER) as DT_PREMIER
+    from (
+        select AXE, SOCIETE, COMPTE, AFFAIRE, PRET, TYPE_TIERS, CODE_TIERS, @debut as DT_PREMIER from DEPART
+        union all
+        select AXE, SOCIETE, COMPTE, AFFAIRE, PRET, TYPE_TIERS, CODE_TIERS, DT from MVT
+    ) C
+    group by AXE, SOCIETE, COMPTE, AFFAIRE, PRET, TYPE_TIERS, CODE_TIERS
+),
+
+GRILLE as (
+    select C.AXE, C.SOCIETE, C.COMPTE, C.AFFAIRE, C.PRET, C.TYPE_TIERS, C.CODE_TIERS, P.DT,
+           isnull(M.PER_DB, 0) as PER_DB,
+           isnull(M.PER_CR, 0) as PER_CR
+    from CLE C
+    inner join PERIODE P
+            on P.DT >= C.DT_PREMIER
+    left join MVT M
+           on M.DT = P.DT
+          and M.AXE = C.AXE and M.SOCIETE = C.SOCIETE and M.COMPTE = C.COMPTE
+          and M.AFFAIRE = C.AFFAIRE and M.PRET = C.PRET
+          and M.TYPE_TIERS = C.TYPE_TIERS and M.CODE_TIERS = C.CODE_TIERS
+),
+
+-- Cumuls des mouvements depuis le début de la fenêtre, et depuis janvier
+CUMUL as (
+    select G.*,
+           sum(G.PER_DB) over (partition by G.AXE, G.SOCIETE, G.COMPTE, G.AFFAIRE, G.PRET, G.TYPE_TIERS, G.CODE_TIERS
+                               order by G.DT rows unbounded preceding) as CUM_DB,
+           sum(G.PER_CR) over (partition by G.AXE, G.SOCIETE, G.COMPTE, G.AFFAIRE, G.PRET, G.TYPE_TIERS, G.CODE_TIERS
+                               order by G.DT rows unbounded preceding) as CUM_CR,
+           sum(G.PER_DB) over (partition by G.AXE, G.SOCIETE, G.COMPTE, G.AFFAIRE, G.PRET, G.TYPE_TIERS, G.CODE_TIERS, year(G.DT)
+                               order by G.DT rows unbounded preceding) as CUM_AN_DB,
+           sum(G.PER_CR) over (partition by G.AXE, G.SOCIETE, G.COMPTE, G.AFFAIRE, G.PRET, G.TYPE_TIERS, G.CODE_TIERS, year(G.DT)
+                               order by G.DT rows unbounded preceding) as CUM_AN_CR
+    from GRILLE G
+)
+
+insert into <?=odiRef.getObjectName("L", "MOLBAL_AUX", "MSSQL_ODS_FINANCE", "D") ?>
+    (CD_STE_CLI_CTX, DT_PER, CD_COMPTE, CD_TYP_AXE, CD_AFR_CTX, CD_CRC_CTX, CD_TYP_TIERS, CD_TIERS,
+     MT_DEBIT_SLD_DEB, MT_CREDIT_SLD_DEB, MT_DEBIT_SLD_FIN, MT_CREDIT_SLD_FIN,
+     MT_DEBIT_MEN, MT_CREDIT_MEN, MT_DEBIT_ANN, MT_CREDIT_ANN)
+select
+    C.SOCIETE,
+    convert(char(8), C.DT, 112),
+    C.COMPTE, C.AXE, C.AFFAIRE, C.PRET, C.TYPE_TIERS, C.CODE_TIERS,
+    -- solde début
+    isnull(D.SDEB_DB, 0) + isnull(D.PER_DB, 0) + C.CUM_DB - C.PER_DB,
+    isnull(D.SDEB_CR, 0) + isnull(D.PER_CR, 0) + C.CUM_CR - C.PER_CR,
+    -- solde fin
+    case when S.NET > 0 then S.NET  else 0 end,
+    case when S.NET < 0 then -S.NET else 0 end,
+    -- mouvements du mois
+    C.PER_DB,
+    C.PER_CR,
+    -- mouvements cumulés depuis janvier
+    case when year(C.DT) = year(@depart) then isnull(D.MVT_DB, 0) else 0 end + C.CUM_AN_DB,
+    case when year(C.DT) = year(@depart) then isnull(D.MVT_CR, 0) else 0 end + C.CUM_AN_CR
+from CUMUL C
+left join DEPART D
+       on D.AXE = C.AXE and D.SOCIETE = C.SOCIETE and D.COMPTE = C.COMPTE
+      and D.AFFAIRE = C.AFFAIRE and D.PRET = C.PRET
+      and D.TYPE_TIERS = C.TYPE_TIERS and D.CODE_TIERS = C.CODE_TIERS
+cross apply (
+    select isnull(D.SFIN_DB, 0) - isnull(D.SFIN_CR, 0) + C.CUM_DB - C.CUM_CR as NET
+) S
+option (maxrecursion 0)]]></Field>
+	<Field name="ExeChannel" type="java.lang.String"><![CDATA[J]]></Field>
+	<Field name="GlobalId" type="java.lang.String"><![CDATA[61b4d9ae-5892-4033-b4fc-74922af88c5a]]></Field>
+	<Field name="IndErr" type="java.lang.String"><![CDATA[0]]></Field>
+	<Field name="IndLogFinalCmd" type="java.lang.String">null</Field>
+	<Field name="IndLogMethod" type="java.lang.String">null</Field>
+	<Field name="IndLogNb" type="java.lang.String">null</Field>
+	<Field name="LogLevDet" type="java.lang.String"><![CDATA[3]]></Field>
+	<Field name="MapTaskType" type="java.lang.String">null</Field>
+	<Field name="Nno" type="com.sunopsis.sql.DbInt"><![CDATA[3]]></Field>
+	<Field name="OrdTrt" type="com.sunopsis.sql.DbInt"><![CDATA[70]]></Field>
+	<Field name="ParScenTaskNo" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="ScenNo" type="com.sunopsis.sql.DbInt"><![CDATA[1626559]]></Field>
+	<Field name="ScenTaskNo" type="com.sunopsis.sql.DbInt"><![CDATA[7]]></Field>
+	<Field name="TaskName1" type="java.lang.String"><![CDATA[Procédure]]></Field>
+	<Field name="TaskName2" type="java.lang.String"><![CDATA[IOM.MOLBAL_AUX.Calcl.V0_1]]></Field>
+	<Field name="TaskName3" type="java.lang.String"><![CDATA[Chargement des tables]]></Field>
+	<Field name="TaskType" type="java.lang.String"><![CDATA[S]]></Field>
+</Object>
+<Object class="com.sunopsis.dwg.dbobj.SnpScenStep">
+		<Field name="BrpId" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="CleanupOnError" type="java.lang.String">null</Field>
+	<Field name="ContextCode" type="java.lang.String">null</Field>
+	<Field name="FContextCode" type="java.lang.String">null</Field>
+	<Field name="GenInfo" type="java.lang.String">null</Field>
+	<Field name="GlobalId" type="java.lang.String"><![CDATA[798f288e-eea8-4ea5-acaf-12608f638751]]></Field>
+	<Field name="IndLogMethod" type="java.lang.String"><![CDATA[Y]]></Field>
+	<Field name="ITxtVarValue" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="JagentLschemaName" type="java.lang.String">null</Field>
+	<Field name="KoExit" type="java.lang.String"><![CDATA[1]]></Field>
+	<Field name="KoExitCode" type="java.lang.String">null</Field>
+	<Field name="KoNextStep" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="KoRetry" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="KoRetryInterv" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="LschemaName" type="java.lang.String">null</Field>
+	<Field name="MaxErr" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="MaxErrPrct" type="java.lang.String">null</Field>
+	<Field name="ModCode" type="java.lang.String">null</Field>
+	<Field name="Nno" type="com.sunopsis.sql.DbInt"><![CDATA[4]]></Field>
+	<Field name="OkExit" type="java.lang.String"><![CDATA[1]]></Field>
+	<Field name="OkExitCode" type="java.lang.String"><![CDATA[0]]></Field>
+	<Field name="OkNextStep" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="ResName" type="java.lang.String">null</Field>
+	<Field name="ScenNo" type="com.sunopsis.sql.DbInt"><![CDATA[1626559]]></Field>
+	<Field name="StepName" type="java.lang.String"><![CDATA[IOR.T004.ref_OKfintracechgt.V0_1]]></Field>
+	<Field name="StepType" type="java.lang.String"><![CDATA[T]]></Field>
+	<Field name="TableName" type="java.lang.String">null</Field>
+	<Field name="VarIncr" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="VarLongValue" type="java.lang.String">null</Field>
+	<Field name="VarName" type="java.lang.String">null</Field>
+	<Field name="VarOp" type="java.lang.String">null</Field>
+</Object>
+<Object class="com.sunopsis.dwg.dbobj.SnpScenTask">
+		<Field name="BrpId" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="ColConnectId" type="java.lang.String">null</Field>
+	<Field name="ColContextCode" type="java.lang.String">null</Field>
+	<Field name="ColEncKey" type="java.lang.String">null</Field>
+	<Field name="ColEncKeyVect" type="java.lang.String">null</Field>
+	<Field name="ColIndCommit" type="java.lang.String">null</Field>
+	<Field name="ColIndEnc" type="java.lang.String">null</Field>
+	<Field name="ColIsolLevel" type="java.lang.String">null</Field>
+	<Field name="ColLschemaName" type="java.lang.String">null</Field>
+	<Field name="ColTechIntName" type="java.lang.String"><![CDATA[MICROSOFT_SQL_SERVER]]></Field>
+	<Field name="ColTxt" type="java.lang.String">null</Field>
+	<Field name="DefConnectId" type="java.lang.String">null</Field>
+	<Field name="DefContextCode" type="java.lang.String">null</Field>
+	<Field name="DefEncKey" type="java.lang.String">null</Field>
+	<Field name="DefEncKeyVect" type="java.lang.String">null</Field>
+	<Field name="DefIndCommit" type="java.lang.String">null</Field>
+	<Field name="DefIndEnc" type="java.lang.String">null</Field>
+	<Field name="DefIsolLevel" type="java.lang.String">null</Field>
+	<Field name="DefLschemaName" type="java.lang.String"><![CDATA[MSSQL_DWH]]></Field>
+	<Field name="DefTechIntName" type="java.lang.String"><![CDATA[MICROSOFT_SQL_SERVER]]></Field>
+	<Field name="DefTxt" type="java.lang.String"><![CDATA[update	<?=odiRef.getObjectName("L", "PWTSDC", "MSSQL_DWH", "D") ?>
+set	DA_FIN_TRT = getDate(),
+	LB_STA_TRT = 'OK'
+where	LB_NOM_SCN_SUN = '<?=odiRef.getSession("SESS_NAME") ?>'
+and	ID_TRT_ALI = <?=odiRef.getSession("SESS_NO") ?>;
+]]></Field>
+	<Field name="ExeChannel" type="java.lang.String"><![CDATA[J]]></Field>
+	<Field name="GlobalId" type="java.lang.String"><![CDATA[55ec443c-360b-4803-b4b1-ad05abedfe56]]></Field>
+	<Field name="IndErr" type="java.lang.String"><![CDATA[0]]></Field>
+	<Field name="IndLogFinalCmd" type="java.lang.String">null</Field>
+	<Field name="IndLogMethod" type="java.lang.String">null</Field>
+	<Field name="IndLogNb" type="java.lang.String">null</Field>
+	<Field name="LogLevDet" type="java.lang.String"><![CDATA[3]]></Field>
+	<Field name="MapTaskType" type="java.lang.String">null</Field>
+	<Field name="Nno" type="com.sunopsis.sql.DbInt"><![CDATA[4]]></Field>
+	<Field name="OrdTrt" type="com.sunopsis.sql.DbInt"><![CDATA[0]]></Field>
+	<Field name="ParScenTaskNo" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="ScenNo" type="com.sunopsis.sql.DbInt"><![CDATA[1626559]]></Field>
+	<Field name="ScenTaskNo" type="com.sunopsis.sql.DbInt"><![CDATA[8]]></Field>
+	<Field name="TaskName1" type="java.lang.String"><![CDATA[Procédure]]></Field>
+	<Field name="TaskName2" type="java.lang.String"><![CDATA[IOR.T004.ref_OKfintracechgt.V0_1]]></Field>
+	<Field name="TaskName3" type="java.lang.String"><![CDATA[Maj état fin traitement]]></Field>
+	<Field name="TaskType" type="java.lang.String"><![CDATA[S]]></Field>
+</Object>
+<Object class="com.sunopsis.dwg.dbobj.SnpScenTask">
+		<Field name="BrpId" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="ColConnectId" type="java.lang.String">null</Field>
+	<Field name="ColContextCode" type="java.lang.String">null</Field>
+	<Field name="ColEncKey" type="java.lang.String">null</Field>
+	<Field name="ColEncKeyVect" type="java.lang.String">null</Field>
+	<Field name="ColIndCommit" type="java.lang.String">null</Field>
+	<Field name="ColIndEnc" type="java.lang.String">null</Field>
+	<Field name="ColIsolLevel" type="java.lang.String">null</Field>
+	<Field name="ColLschemaName" type="java.lang.String">null</Field>
+	<Field name="ColTechIntName" type="java.lang.String"><![CDATA[MICROSOFT_SQL_SERVER]]></Field>
+	<Field name="ColTxt" type="java.lang.String">null</Field>
+	<Field name="DefConnectId" type="java.lang.String">null</Field>
+	<Field name="DefContextCode" type="java.lang.String">null</Field>
+	<Field name="DefEncKey" type="java.lang.String">null</Field>
+	<Field name="DefEncKeyVect" type="java.lang.String">null</Field>
+	<Field name="DefIndCommit" type="java.lang.String">null</Field>
+	<Field name="DefIndEnc" type="java.lang.String">null</Field>
+	<Field name="DefIsolLevel" type="java.lang.String">null</Field>
+	<Field name="DefLschemaName" type="java.lang.String"><![CDATA[MSSQL_DWH]]></Field>
+	<Field name="DefTechIntName" type="java.lang.String"><![CDATA[MICROSOFT_SQL_SERVER]]></Field>
+	<Field name="DefTxt" type="java.lang.String"><![CDATA[update	<?=odiRef.getObjectName("L", "PWTTRE", "MSSQL_DWH", "D") ?>
+set	DA_DER_TRT = getDate(),
+	DA_DON_A_TRT = null,
+	DA_DEB_DEL_TRT = DA_DON_A_TRT,
+	DA_FIN_DEL_FOR = null,
+	NO_SEQ = NO_SEQ + 1,
+	ID_DET_TRT_ALI = <?=odiRef.getSession("SESS_NO") ?>
+where	LB_NOM_SCN_SUN = '<?=odiRef.getSession("SESS_NAME") ?>';]]></Field>
+	<Field name="ExeChannel" type="java.lang.String"><![CDATA[J]]></Field>
+	<Field name="GlobalId" type="java.lang.String"><![CDATA[b9240210-6e05-4b84-bc90-de6367b46d9e]]></Field>
+	<Field name="IndErr" type="java.lang.String"><![CDATA[0]]></Field>
+	<Field name="IndLogFinalCmd" type="java.lang.String">null</Field>
+	<Field name="IndLogMethod" type="java.lang.String">null</Field>
+	<Field name="IndLogNb" type="java.lang.String">null</Field>
+	<Field name="LogLevDet" type="java.lang.String"><![CDATA[3]]></Field>
+	<Field name="MapTaskType" type="java.lang.String">null</Field>
+	<Field name="Nno" type="com.sunopsis.sql.DbInt"><![CDATA[4]]></Field>
+	<Field name="OrdTrt" type="com.sunopsis.sql.DbInt"><![CDATA[10]]></Field>
+	<Field name="ParScenTaskNo" type="com.sunopsis.sql.DbInt"><![CDATA[null]]></Field>
+	<Field name="ScenNo" type="com.sunopsis.sql.DbInt"><![CDATA[1626559]]></Field>
+	<Field name="ScenTaskNo" type="com.sunopsis.sql.DbInt"><![CDATA[9]]></Field>
+	<Field name="TaskName1" type="java.lang.String"><![CDATA[Procédure]]></Field>
+	<Field name="TaskName2" type="java.lang.String"><![CDATA[IOR.T004.ref_OKfintracechgt.V0_1]]></Field>
+	<Field name="TaskName3" type="java.lang.String"><![CDATA[Maj date dernier traitement OK]]></Field>
+	<Field name="TaskType" type="java.lang.String"><![CDATA[S]]></Field>
+</Object>
+<Object class="com.sunopsis.dwg.dbobj.SnpFKXRef">
+		<Field name="RefKey" type="java.lang.String"><![CDATA[SNP_EXPTXTHEADER.224915441]]></Field>
+	<Field name="RefObjGlobalId" type="java.lang.String"><![CDATA[bb499b05-cba8-4a47-9c66-5272d3cb9f8c]]></Field>
+ <Field name="RefObjFQName" type="java.lang.String">null</Field>
+ <Field name="RefObjFQType" type="java.lang.String">null</Field>
+ <Field name="RefObjFQNameLengths" type="java.lang.String">null</Field>
+</Object>
+<Object class="com.sunopsis.dwg.dbobj.SnpFKXRef">
+		<Field name="RefKey" type="java.lang.String"><![CDATA[SNP_PACKAGE.394833]]></Field>
+	<Field name="RefObjGlobalId" type="java.lang.String"><![CDATA[03d7090e-45f2-46d7-bc6e-5857796576db]]></Field>
+ <Field name="RefObjFQName" type="java.lang.String"><![CDATA[INEO.ODS.IWM.LIGIS.FINANCE.V0_1]]></Field>
+ <Field name="RefObjFQType" type="java.lang.String"><![CDATA[SNP_PROJECT.SNP_FOLDER.SNP_PACKAGE]]></Field>
+ <Field name="RefObjFQNameLengths" type="java.lang.String"><![CDATA[4.3.22]]></Field>
+</Object>
+<Object class="com.sunopsis.dwg.dbobj.SnpFKXRef">
+		<Field name="RefKey" type="java.lang.String"><![CDATA[SNP_SCEN.1626559]]></Field>
+	<Field name="RefObjGlobalId" type="java.lang.String"><![CDATA[799c11fb-4334-41f6-8633-dc42e54f21b3]]></Field>
+ <Field name="RefObjFQName" type="java.lang.String"><![CDATA[INEO.ODS.IWM.LIGIS.FINANCE.V0_1.IWM_LIGIS_FINANCE Version 0_1]]></Field>
+ <Field name="RefObjFQType" type="java.lang.String"><![CDATA[SNP_PROJECT.SNP_FOLDER.SNP_PACKAGE.SNP_SCEN]]></Field>
+ <Field name="RefObjFQNameLengths" type="java.lang.String"><![CDATA[4.3.22.29]]></Field>
+</Object>
+<Object class="com.sunopsis.dwg.dbobj.SnpFKXRef">
+		<Field name="RefKey" type="java.lang.String"><![CDATA[SNP_EXPTXTHEADER.224915442]]></Field>
+	<Field name="RefObjGlobalId" type="java.lang.String"><![CDATA[36dc4f57-b3cf-47f4-9e13-75e8fb3a8ac9]]></Field>
+ <Field name="RefObjFQName" type="java.lang.String">null</Field>
+ <Field name="RefObjFQType" type="java.lang.String">null</Field>
+ <Field name="RefObjFQNameLengths" type="java.lang.String">null</Field>
+</Object>
+<Object class="com.sunopsis.dwg.dbobj.SnpFKXRef">
+		<Field name="RefKey" type="java.lang.String"><![CDATA[SNP_SCENSTEP.1626559.0]]></Field>
+	<Field name="RefObjGlobalId" type="java.lang.String"><![CDATA[9c05a516-8558-408c-b026-24df36c1d1b8]]></Field>
+ <Field name="RefObjFQName" type="java.lang.String">null</Field>
+ <Field name="RefObjFQType" type="java.lang.String">null</Field>
+ <Field name="RefObjFQNameLengths" type="java.lang.String">null</Field>
+</Object>
+<Object class="com.sunopsis.dwg.dbobj.SnpFKXRef">
+		<Field name="RefKey" type="java.lang.String"><![CDATA[SNP_SCENSTEP.1626559.1]]></Field>
+	<Field name="RefObjGlobalId" type="java.lang.String"><![CDATA[07c9c04c-3d7b-40a1-b543-3964d3c94b85]]></Field>
+ <Field name="RefObjFQName" type="java.lang.String">null</Field>
+ <Field name="RefObjFQType" type="java.lang.String">null</Field>
+ <Field name="RefObjFQNameLengths" type="java.lang.String">null</Field>
+</Object>
+<Object class="com.sunopsis.dwg.dbobj.SnpFKXRef">
+		<Field name="RefKey" type="java.lang.String"><![CDATA[SNP_SCENSTEP.1626559.2]]></Field>
+	<Field name="RefObjGlobalId" type="java.lang.String"><![CDATA[e4380fec-0930-499d-9b93-0913f6b68d95]]></Field>
+ <Field name="RefObjFQName" type="java.lang.String">null</Field>
+ <Field name="RefObjFQType" type="java.lang.String">null</Field>
+ <Field name="RefObjFQNameLengths" type="java.lang.String">null</Field>
+</Object>
+<Object class="com.sunopsis.dwg.dbobj.SnpFKXRef">
+		<Field name="RefKey" type="java.lang.String"><![CDATA[SNP_SCENSTEP.1626559.3]]></Field>
+	<Field name="RefObjGlobalId" type="java.lang.String"><![CDATA[94950d65-ee02-4d52-a7b4-596f9b666840]]></Field>
+ <Field name="RefObjFQName" type="java.lang.String">null</Field>
+ <Field name="RefObjFQType" type="java.lang.String">null</Field>
+ <Field name="RefObjFQNameLengths" type="java.lang.String">null</Field>
+</Object>
+<Object class="com.sunopsis.dwg.dbobj.SnpFKXRef">
+		<Field name="RefKey" type="java.lang.String"><![CDATA[SNP_SCENSTEP.1626559.4]]></Field>
+	<Field name="RefObjGlobalId" type="java.lang.String"><![CDATA[798f288e-eea8-4ea5-acaf-12608f638751]]></Field>
+ <Field name="RefObjFQName" type="java.lang.String">null</Field>
+ <Field name="RefObjFQType" type="java.lang.String">null</Field>
+ <Field name="RefObjFQNameLengths" type="java.lang.String">null</Field>
+</Object>
+<Object class="com.sunopsis.dwg.DwgExportSummary">
+		<Field name="ExpTxtNb" type="com.sunopsis.sql.DbInt"><![CDATA[2]]></Field>
+	<Field name="InstObjNb" type="com.sunopsis.sql.DbInt"><![CDATA[0]]></Field>
+	<Field name="JoinColNb" type="com.sunopsis.sql.DbInt"><![CDATA[0]]></Field>
+	<Field name="JoinNb" type="com.sunopsis.sql.DbInt"><![CDATA[0]]></Field>
+	<Field name="KeyColNb" type="com.sunopsis.sql.DbInt"><![CDATA[0]]></Field>
+	<Field name="KeyNb" type="com.sunopsis.sql.DbInt"><![CDATA[0]]></Field>
+	<Field name="LinkDiagNb" type="com.sunopsis.sql.DbInt"><![CDATA[0]]></Field>
+	<Field name="MorigTxtNb" type="com.sunopsis.sql.DbInt"><![CDATA[0]]></Field>
+	<Field name="MtxtNb" type="com.sunopsis.sql.DbInt"><![CDATA[0]]></Field>
+	<Field name="OrigTxtNb" type="com.sunopsis.sql.DbInt"><![CDATA[0]]></Field>
+	<Field name="OtherObjectsNb" type="com.sunopsis.sql.DbInt"><![CDATA[17]]></Field>
+	<Field name="PlanAgentNb" type="com.sunopsis.sql.DbInt"><![CDATA[0]]></Field>
+	<Field name="StepNb" type="com.sunopsis.sql.DbInt"><![CDATA[0]]></Field>
+	<Field name="TxtNb" type="com.sunopsis.sql.DbInt"><![CDATA[0]]></Field>
+	<Field name="UeOrigNb" type="com.sunopsis.sql.DbInt"><![CDATA[0]]></Field>
+	<Field name="UeUsedNb" type="com.sunopsis.sql.DbInt"><![CDATA[0]]></Field>
+	<Field name="VarPlanAgentNb" type="com.sunopsis.sql.DbInt"><![CDATA[0]]></Field>
+	<Field name="ScenTxtNb" type="com.sunopsis.sql.DbInt"><![CDATA[0]]></Field>
+	<Field name="OdiVersion" type="java.lang.String"><![CDATA[12.2.1]]></Field>
+	<Field name="OriginRepositoryID" type="com.sunopsis.sql.DbInt"><![CDATA[1]]></Field>
+	<Field name="RepositoryVersion" type="java.lang.String"><![CDATA[05.02.02.11]]></Field>
+</Object>
+</SunopsisExport>
